@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi 👋, I'm Priyanka D
 
-<!--
-**PriyankaD0309/PriyankaD0309** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Science Engineering Student
+💻 Aspiring Software Developer & Data Science Intern
+☁️ Learning Azure & Machine Learning
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+* Programming: C++, Python
+* Database: SQL
+* Tools: Git, VS Code, Azure
+* Concepts: OOP, Data Structures, Machine Learning
+
+---
+
+## 📌 Projects
+
+* EEG-Based Cognitive Analysis (MLP, Streamlit)
+* Spam Email Classifier (Naive Bayes)
+* Bank Account Management System (C++)
+
+---
+
+## 📫 Contact
+
+* Email: [priyankagowda0309@gmail.com](mailto:priyankagowda0309@gmail.com)
