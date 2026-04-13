@@ -1,7 +1,7 @@
 # Hi 👋, I'm Priyanka D
 
 🎓 Information Science Engineering Student
-💻 Aspiring Software Developer & Data Science Intern
+💻 Aspiring Software Engineer
 ☁️ Learning Azure & Machine Learning
 
 ---
